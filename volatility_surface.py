@@ -53,7 +53,7 @@ def get_option_data(stock_price, rf_rate, ticker, option_type, time = 0, volatil
             data = chain.calls
         elif option_type == 'put':
             data = chain.puts
-        
+
         # Uses same logic as within black_scholes to calculate time to maturity
         if time == 0:
             time_to_maturity = pd.to_datetime(date) - pd.to_datetime('today')

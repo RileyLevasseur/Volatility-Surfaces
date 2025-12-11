@@ -1,0 +1,3 @@
+- Implements the Black-Scholes model to calculate the theoretical value of both call and put options.
+- Calculates implied volatility using market value and Brent's method.
+- Graphs the volatility surface using the implied volatility.
